@@ -1,0 +1,39 @@
+project:
+  type: website
+  render:
+    - "*.qmd"
+    - "*.md"
+    - "!README.md"
+
+lang: fr
+
+website:
+  title: "PORTFOLIO SIG & CARTOGRAPHIE"
+  draft-mode: gone
+  navbar:
+    right:
+      - icon: bi-globe-americas
+        text: "Projets"
+        href: index.html 
+        id: nav-projets
+      - icon: person-bounding-box
+        href: a-propos.md
+        text: À propos
+      - icon: github
+        href: https://github.com/charlotte-lm
+        text: GitHub
+        target: _blank
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/charlotte-le-mogne-78101840
+        text: LinkedIn
+        target: _blank
+        aria-label: LinkedIn
+
+format:
+  html:
+    theme: 
+      - cosmo
+      - custom.scss
+    toc: false
+    code-fold: true

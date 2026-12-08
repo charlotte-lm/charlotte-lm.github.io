@@ -1,0 +1,86 @@
+---
+pagetitle: "Portfolio SIG & Cartographie"
+listing:
+  type: grid
+  grid-columns: 3
+  fields: [image, title, categories, description]
+  contents: 
+    - 2026-dev-ia-data-geo
+    - 2025-structure-residentielle-unites-urbaines
+    - 2025-flux-domicile-travail-ZE35
+    - 2025-ventilation-batiments-brest
+    - 2025-analyse-gtfs-rennes
+    - 2025-analyse-prix-logement-dvf
+    - 2025-teledection-incendie-maures
+    - 2024-analyse-agriculture-bretagne
+    - 2024-directive-inspire-plateformes-donnees
+    - 2025-cartogramme-investissements-afrique
+    - 2025-resultats-elections-europennes
+    - 2025-occupation-mailles-traces-gps
+  categories: false
+  sort: false
+---
+
+<!-- Titre page (Projets) et présentation -->
+
+## <span class="text-primary-custom"><i class="bi bi-globe-americas" style="margin-right: 0.35em;" aria-hidden="true"></i>**Projets**</span>  
+
+Géomaticienne et chargée de projets SIG, je&nbsp;présente dans ce portfolio des travaux passés de&nbsp;cartographie, d'analyse spatiale, de traitement de données et d'infographie.
+
+---
+
+
+<!-- Menu manuel vers pages catégories (version `index.html`) -->
+
+::: {.category-nav}
+<a href="../index.html" style="text-decoration: none;"><i class="bi bi-house" style="margin-right: 0.35em;" aria-hidden="true"></i>Tous les projets&nbsp;</a> ·
+[QGIS](index.html#category=QGIS)·
+[R](index.html#category=R)·
+[Statistiques](index.html#category=Statistiques)·
+[SQL](index.html#category=SQL)·
+[Infographie](index.html#category=Infographie)·
+[IA](index.html#category=IA)
+:::
+
+
+<!-- Script de mise en forme du menu manuel des catégories via classe personnalisée .is-active-category -->
+
+<script>
+// Met en gras le lien de catégorie correspondant à l'ancre #category=... de l'URL
+// (écoute les changements de hash et les clics directs sur le listing Quarto)
+(function () {
+  function updateActiveCategoryLink() {
+    const hash = decodeURIComponent(window.location.hash || "");
+    const match = hash.match(/#category=([^&]+)/);
+    const activeCat = match ? match[1].trim().toLowerCase() : null;
+
+    document.querySelectorAll('.category-nav a[href*="#category="]').forEach((link) => {
+      const href = decodeURIComponent(link.getAttribute("href") || "");
+      const linkMatch = href.match(/#category=([^&]+)/);
+      const linkCat = linkMatch ? linkMatch[1].trim().toLowerCase() : null;
+
+      if (activeCat && linkCat === activeCat) {
+        link.classList.add("is-active-category");
+        link.setAttribute("aria-current", "page");
+      } else {
+        link.classList.remove("is-active-category");
+        link.removeAttribute("aria-current");
+      }
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", updateActiveCategoryLink);
+  window.addEventListener("hashchange", updateActiveCategoryLink);
+  window.addEventListener("popstate", updateActiveCategoryLink);
+
+  document.addEventListener("click", (e) => {
+    if (e.target.closest('.category-nav a[href*="#category="]')) {
+      setTimeout(updateActiveCategoryLink, 50);
+    }
+  });
+})();
+</script>
+
+
+<!-- Contenu Listing -->
+  

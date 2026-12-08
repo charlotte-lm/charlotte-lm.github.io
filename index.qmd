@@ -1,0 +1,45 @@
+---
+pagetitle: "Portfolio SIG & Cartographie"
+listing:
+  type: grid
+  grid-columns: 3
+  fields: [image, title, categories, description]
+  contents: 
+    - projets/2026-dev-ia-data-geo
+    - projets/2025-structure-residentielle-unites-urbaines
+    - projets/2025-flux-domicile-travail-ZE35
+    - projets/2025-ventilation-batiments-brest
+    - projets/2025-analyse-gtfs-rennes
+    - projets/2025-analyse-prix-logement-dvf
+    - projets/2025-teledection-incendie-maures
+    - projets/2026-bivariee-agriculture
+    - projets/2024-directive-inspire-plateformes-donnees
+    - projets/2025-cartogramme-investissements-afrique
+    - projets/2024-analyse-agriculture-bretagne
+    - projets/2025-resultats-elections-europennes
+    - projets/2025-occupation-mailles-traces-gps
+  sort: false
+---
+
+
+<!-- Titre page (Projets) et présentation) -->
+
+## <span class="text-primary-custom"><i class="bi bi-globe-americas" style="margin-right: 0.35em;" aria-hidden="true"></i>**Projets**</span>  
+
+Géomaticienne et chargée de projets SIG, je&nbsp;présente dans ce portfolio des travaux passés de&nbsp;cartographie, d'analyse spatiale, de traitement de données et d'infographie.
+
+---
+
+<!-- Menu manuel vers pages catégories (version `projets/index.html) -->
+
+::: {.category-nav}
+<a href="index.html" style="text-decoration: none;"><i class="bi bi-house-fill" style="margin-right: 0.35em;" aria-hidden="true"></i><b>Tous les projets&nbsp;</b></a> ·
+[QGIS](projets/index.html#category=QGIS)·
+[R](projets/index.html#category=R)·
+[Statistiques](projets/index.html#category=Statistiques)·
+[SQL](projets/index.html#category=SQL)·
+[Infographie](projets/index.html#category=Infographie)· 
+[IA](projets/index.html#category=IA) 
+:::
+
+<!-- Contenu Listing -->

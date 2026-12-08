@@ -1,0 +1,290 @@
+/* --- STYLES PERSONNALISÉS PORTFOLIO --- */
+
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+
+/*-- scss:defaults --*/
+
+// Variables globales
+$primary: #12664f;
+$body-bg: #fafafa;
+$navbar-bg: #12664f;
+$font-family-sans-serif: "Montserrat", system-ui, sans-serif;
+$headings-font-family: "League Spartan", "Montserrat", sans-serif;
+$headings-color: #111111;
+$headings-font-weight: 900;
+
+// Variables globales
+$accent-color: #01295f;
+
+
+
+/*-- scss:rules --*/
+
+/* === TITRES (PAGES ET EN-TÊTES) === */
+
+// Titres de contenu
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+#title-block-header .title {
+  font-family: $font-family-sans-serif;
+  font-weight: 700;
+  color: #111111;
+}
+
+// Mise en valeur de la classe personnalisée .text-primary-custom avec la couleur primaire du thème
+.text-primary-custom {
+  color: $accent-color;
+}
+
+// /* Filet sous les titres h2 en couleur d'accentuation */
+// h2.anchored {
+//   border-bottom: 2px solid $accent-color;
+//   padding-bottom: 1rem;
+//   padding-top: 1rem;
+// }
+
+// /* Supprimer le filet sous les titres h2 */
+// h2.anchored {
+//   border-bottom: none;
+// }
+
+// Flècle d'habillage des titres h3
+h3::before {
+  content: "\f138";
+  font-family: "bootstrap-icons";
+  font-size: 1em;
+  color: $accent-color;
+  margin-right: 0.45rem;
+  font-weight: 900;
+  display: inline-block;
+  line-height: 1;
+  vertical-align: -0.1em;
+}
+
+// Interligne haut h3
+h3 {
+  margin-top: 2.5rem;
+}
+
+/* === BARRE DE NAVIGATION === */
+
+// Titre du site en League Spartan
+.navbar-title {
+  font-family: $headings-font-family;
+  font-weight: $headings-font-weight;
+}
+
+// Masquer les libellés texte des icônes sociales sur grand écran
+.navbar a[href*="github.com"] .menu-text,
+.navbar a[href*="linkedin.com"] .menu-text {
+  display: none;
+}
+
+// Réafficher les libellés dans le menu mobile / replié (< 992px)
+@media (max-width: 991.98px) {
+  .navbar a[href*="github.com"] .menu-text,
+  .navbar a[href*="linkedin.com"] .menu-text {
+    display: inline;
+    margin-left: 0.45rem;
+  }
+}
+
+
+/* === MENU CATÉGORIES MANUEL ET FILTRES === */
+
+// Menu manuel de liens vers les catégories (home et page projets)
+.category-nav,
+.category-nav a {
+  font-family: $headings-font-family;
+  font-size: 1.1rem;
+}
+
+// Liens filtrants (menu manuel de catégories et liens vers #category=...)
+a[href*="#category="] {
+  display: inline-block;
+  padding: 0rem 0.4em;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+a[href*="#category="]:hover {
+  opacity: 0.85;
+}
+
+// Mise en gras de la catégorie active sans soulignement via classe personnalisée is-active-category
+a[href*="#category="].is-active-category,
+a[href*="#category="].is-active-category:hover,
+a[href*="#category="].is-active-category:focus,
+.category-nav a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+
+/* === CARTES DE LA GRILLE === */
+
+// Conteneur global de la carte
+.quarto-grid-item {
+  border-radius: 6px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.quarto-grid-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.quarto-grid-item-over {
+  outline: 2px solid $primary;
+}
+
+// Vignette de la carte
+.quarto-grid-item img {
+  object-fit: cover;
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+}
+
+// Titre de la carte
+.card-title,
+.quarto-grid-item .card-title,
+.quarto-grid-item .card-title a {
+  font-family: $font-family-sans-serif;
+  font-weight: 700;
+  color: #111111;
+  text-decoration: none;
+}
+
+// Catégories affichées dans la carte
+.quarto-grid-item .listing-categories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+  margin-left: 0;
+  padding-left: 0;
+  font-family: $headings-font-family;
+}
+
+.quarto-grid-item .listing-categories .listing-category {
+  border: none;
+  background: transparent;
+  text-transform: none;
+  padding: 0;
+  margin: 0;
+  opacity: 1;
+  font-size: 0.9rem;
+  color: var(--bs-link-color);
+  font-family: $headings-font-family;
+}
+
+.quarto-grid-item .listing-categories .listing-category a {
+  color: inherit;
+  text-decoration: none;
+  padding: 0;
+  margin: 0;
+}
+
+.quarto-grid-item .listing-categories .listing-category a:hover {
+  color: var(--bs-link-hover-color);
+}
+
+/* === CATÉGORIES SUR LES FICHES PROJETS === */
+
+// Conteneur et liens des catégories en haut d'une fiche
+.quarto-title .quarto-categories {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0;
+}
+
+.quarto-title .quarto-categories .quarto-category {
+  border: none;
+  background: transparent;
+  text-transform: none;
+  padding: 0;
+  margin: 0;
+  opacity: 1;
+  font-size: 1rem;
+  color: var(--bs-link-color);
+  font-family: $headings-font-family;
+}
+
+.quarto-title .quarto-categories .quarto-category a,
+.quarto-title .quarto-categories a[href*="#category="] {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  color: inherit;
+  text-decoration: none;
+  font-family: $headings-font-family;
+}
+
+// Séparateur point médian commun aux catégories (grilles et fiches)
+.quarto-title .quarto-categories .quarto-category + .quarto-category::before,
+.quarto-grid-item .listing-categories .listing-category + .listing-category::before {
+  content: "·";
+  margin-left: 0.25em;
+  margin-right: 0.25em;
+  color: inherit;
+  display: inline-block;
+  font-family: $headings-font-family;
+}
+
+
+/* === LIENS DE CONTACT === */
+
+// Liens bloc contact soulignés seulement au survol
+.contact-links a,
+.contact-links a:visited {
+  text-decoration: none;
+}
+
+.contact-links a:hover,
+.contact-links a:focus {
+  text-decoration: underline;
+}
+
+/* === CARROUSEL === */
+
+.carousel {
+  display: flex;
+  flex-direction: column;
+
+  .carousel-indicators {
+    position: static;
+    order: 2;
+    margin-top: -1.25rem;
+    margin-bottom: 0;
+
+    button {
+      background-color: rgba(0, 0, 0, 0.35);
+      width: 24px;
+      height: 4px;
+    }
+
+    button.active {
+      background-color: rgba(0, 0, 0, 0.85);
+    }
+  }
+
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.75));
+  }
+}
+
+/* === SÉPARATEURS === */
+
+hr {
+  border: 0;
+  border-top: 2px solid $accent-color;
+  opacity: 0.85;
+}

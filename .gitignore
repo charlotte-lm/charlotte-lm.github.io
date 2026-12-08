@@ -1,0 +1,28 @@
+# Cache et fichiers systèmes MacOS
+.DS_Store
+
+# Cache et fichiers systèmes Windows
+Desktop.ini
+Thumbs.db
+
+# VSCode
+/.vscode/
+
+# Quarto
+/.quarto/
+/_site/
+_quarto_internal_*
+
+# R / RStudio
+*_cache/
+*_files/
+*.Rhistory
+*.RData
+*.Rproj.user/
+
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.aux
+**/*.quarto_ipynb
