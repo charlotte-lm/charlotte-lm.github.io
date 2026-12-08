@@ -1,0 +1,37 @@
+[
+  {
+    "listing": "/projets/index.html",
+    "items": [
+      "/projets/2026-dev-ia-data-geo/index.html",
+      "/projets/2025-structure-residentielle-unites-urbaines/index.html",
+      "/projets/2025-flux-domicile-travail-ZE35/index.html",
+      "/projets/2025-ventilation-batiments-brest/index.html",
+      "/projets/2025-analyse-gtfs-rennes/index.html",
+      "/projets/2025-analyse-prix-logement-dvf/index.html",
+      "/projets/2025-teledection-incendie-maures/index.html",
+      "/projets/2024-analyse-agriculture-bretagne/index.html",
+      "/projets/2024-directive-inspire-plateformes-donnees/index.html",
+      "/projets/2025-cartogramme-investissements-afrique/index.html",
+      "/projets/2025-resultats-elections-europennes/index.html",
+      "/projets/2025-occupation-mailles-traces-gps/index.html"
+    ]
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/projets/2026-dev-ia-data-geo/index.html",
+      "/projets/2025-structure-residentielle-unites-urbaines/index.html",
+      "/projets/2025-flux-domicile-travail-ZE35/index.html",
+      "/projets/2025-ventilation-batiments-brest/index.html",
+      "/projets/2025-analyse-gtfs-rennes/index.html",
+      "/projets/2025-analyse-prix-logement-dvf/index.html",
+      "/projets/2025-teledection-incendie-maures/index.html",
+      "/projets/2026-bivariee-agriculture/index.html",
+      "/projets/2024-directive-inspire-plateformes-donnees/index.html",
+      "/projets/2025-cartogramme-investissements-afrique/index.html",
+      "/projets/2024-analyse-agriculture-bretagne/index.html",
+      "/projets/2025-resultats-elections-europennes/index.html",
+      "/projets/2025-occupation-mailles-traces-gps/index.html"
+    ]
+  }
+]
