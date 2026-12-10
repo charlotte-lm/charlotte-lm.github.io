@@ -244,12 +244,22 @@ a[href*="#category="].is-active-category:focus,
 // Liens bloc contact soulignés seulement au survol
 .contact-links a,
 .contact-links a:visited {
+  color: var(--bs-body-color);
   text-decoration: none;
 }
 
 .contact-links a:hover,
 .contact-links a:focus {
   text-decoration: underline;
+}
+
+.contact-links i {
+  color: var(--bs-primary);
+}
+
+// Icônes du bloc contact
+.contact-links i {
+  color: var(--bs-primary);
 }
 
 /* === CARROUSEL === */
