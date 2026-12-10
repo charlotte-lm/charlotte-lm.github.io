@@ -46,7 +46,7 @@ Ce portfolio rassemble des travaux d'analyse spatiale réalisés avec QGIS, R, P
 
 ::: {.contact-links}
 - <i class="bi bi-envelope-fill" aria-hidden="true" style="color: var(--bs-primary);"></i> [charlotte.lemogne@gmail.com](mailto:charlotte.lemogne@gmail.com){style="color: var(--bs-body-color);"}
-- <i class="bi bi-postcard-fill" aria-hidden="true" style="color: var(--bs-primary);"></i> [Consulter/télécharger mon CV](documents/CV-Charlotte-Le-Mogne.pdf){target="_blank" style="color: var(--bs-body-color);"}
+- <i class="bi bi-postcard-fill" aria-hidden="true" style="color: var(--bs-primary);"></i> [Consulter/télécharger mon CV](cv.md){style="color: var(--bs-body-color);"}
 - <i class="bi bi-github" aria-hidden="true" style="color: var(--bs-primary);"></i>  [GitHub](https://github.com/charlotte-lm){target="_blank" style="color: var(--bs-body-color);"}
 - <i class="bi bi-linkedin" aria-hidden="true" style="color: var(--bs-primary);"></i>  [LinkedIn](https://www.linkedin.com/in/charlotte-le-mogne-78101840){target="_blank" style="color: var(--bs-body-color);"}
 :::
