@@ -4,6 +4,7 @@ description: "Participation, dynamiques électorales depuis 2004 et croisement s
 date: "2025-01-26"
 image: 2025-resultats-elections-europennes-apercu.webp
 categories: [QGIS, Infographie]
+draft: true
 ---
 
 <!-- Carrousel -->
