@@ -26,7 +26,7 @@ listing:
 
 ## <span class="text-primary-custom"><i class="bi bi-globe-americas" style="margin-right: 0.35em;" aria-hidden="true"></i>**Projets**</span>  
 
-Géomaticienne et chargée de projets SIG, je&nbsp;présente dans ce portfolio des travaux passés de&nbsp;cartographie, d'analyse spatiale, de traitement de données et d'infographie.
+Géomaticienne et chargée de projet SIG –&nbsp;après dix ans de journalisme de données&nbsp;–, je présente dans ce portfolio des travaux de cartographie, d'analyse spatiale, de traitement de données et d'infographie.
 
 ---
 
