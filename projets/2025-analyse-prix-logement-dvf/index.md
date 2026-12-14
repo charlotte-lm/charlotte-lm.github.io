@@ -21,6 +21,12 @@ categories: [R, Statistiques]
   </div>
   <div class="carousel-inner">
     <div class="carousel-item active">
+      <img src="2025-analyse-prix-logement-dvf-07.webp" class="d-block w-100" alt="Sous-marchés immobiliers par Iris (analyse CAH), par Iris, Paris et Petite Couronne">
+    </div>
+    <div class="carousel-item">
+      <img src="2025-analyse-prix-logement-dvf-08.webp" class="d-block w-100" alt="Sous-marchés immobiliers par Iris(analyse CAH), Paris et Petite Couronne - Détail des classes">
+    </div>
+    <div class="carousel-item">
       <img src="2025-analyse-prix-logement-dvf-01.webp" class="d-block w-100" alt="Prix moyen au m² par Iris, Paris et Petite Couronne">
     </div>
     <div class="carousel-item">
@@ -28,12 +34,6 @@ categories: [R, Statistiques]
     </div>
     <div class="carousel-item">
       <img src="2025-analyse-prix-logement-dvf-06.webp" class="d-block w-100" alt="Prix moyen au m² (lissage spatial), Paris et Petite Couronne">
-    </div>
-    <div class="carousel-item">
-      <img src="2025-analyse-prix-logement-dvf-07.webp" class="d-block w-100" alt="Sous-marchés immobiliers par Iris (analyse CAH), par Iris, Paris et Petite Couronne">
-    </div>
-    <div class="carousel-item">
-      <img src="2025-analyse-prix-logement-dvf-08.webp" class="d-block w-100" alt="Sous-marchés immobiliers par Iris(analyse CAH), Paris et Petite Couronne - Détail des classes">
     </div>
     <div class="carousel-item">
       <img src="2025-analyse-prix-logement-dvf-09.webp" class="d-block w-100" alt="Prix moyen au m² (lissage spatial), Plaine commune">
