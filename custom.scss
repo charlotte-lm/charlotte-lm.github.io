@@ -265,31 +265,121 @@ a[href*="#category="].is-active-category:focus,
 /* === CARROUSEL === */
 
 .carousel {
+  --bs-carousel-control-color: #{$accent-color};
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #dee2e6;
+
+  @media (max-width: 575.98px) {
+    justify-content: space-between;
+  }
+
+  .figure-caption {
+    margin-bottom: -0.75rem;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .carousel-inner {
+    width: 100%;
+    height: auto;
+    overflow-x: clip;
+    overflow-y: visible;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    position: static;
+    display: inline-flex;
+    align-items: center;
+    width: auto;
+    height: auto;
+    padding: 0;
+    margin-top: 0.75rem;
+    border: 0;
+    background: none;
+    color: $accent-color;
+    opacity: 0.85;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      opacity: 1;
+    }
+  }
+
+  .carousel-control-prev {
+    order: 1;
+  }
 
   .carousel-indicators {
     position: static;
     order: 2;
-    margin-top: -1.25rem;
-    margin-bottom: 0;
+    flex: 1 1 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    margin: 0.75rem 0 0;
+    padding: 0;
+
+    @media (max-width: 575.98px) {
+      display: none;
+    }
 
     button {
-      background-color: rgba(0, 0, 0, 0.35);
       width: 24px;
       height: 4px;
+      padding: 0;
+      margin: 0 3px;
+      border: 0;
+      background-color: rgba(0, 0, 0, 0.35);
     }
 
     button.active {
-      background-color: rgba(0, 0, 0, 0.85);
+      background-color: $accent-color;
     }
+  }
+
+  .carousel-control-next {
+    order: 3;
   }
 
   .carousel-control-prev-icon,
   .carousel-control-next-icon {
-    filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.75));
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    height: auto;
+    background: none;
+    background-image: none;
+    filter: none;
+    font-size: 1.5rem;
+    line-height: 0.8;
+  }
+
+  .carousel-control-prev-icon::before,
+  .carousel-control-next-icon::before {
+    font-family: "bootstrap-icons";
+    font-style: normal;
+    font-weight: normal;
+    line-height: 1;
+  }
+
+  .carousel-control-prev-icon::before {
+    content: "\f12a";
+  }
+
+  .carousel-control-next-icon::before {
+    content: "\f134";
   }
 }
+
 
 /* === SÉPARATEURS === */
 
