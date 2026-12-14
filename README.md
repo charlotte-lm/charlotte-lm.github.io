@@ -74,3 +74,8 @@ Ordre défini dans index.qmd
 - Classe interne `.img-profil` pour gérer l'emplacement de l'image de profil. Style défini en fin de page.
 - Liens "En savoir plus" avec style manuel
 - Classe interne `.contact-links` pour la mise en forme du bloc contact (liens non soulignés)
+
+## TO DO
+
+- ajouter projets gendarmerie, Département du Finistère, SNCF Réseaux
+- ajouter légendes images si manquantes
