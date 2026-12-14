@@ -11,6 +11,7 @@ website:
   title: "PORTFOLIO SIG & CARTOGRAPHIE"
   draft-mode: gone
   navbar:
+    pinned: true
     right:
       - icon: bi-globe-americas
         text: "Projets"
