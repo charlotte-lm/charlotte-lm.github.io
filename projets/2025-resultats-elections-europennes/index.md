@@ -19,13 +19,14 @@ draft: true
 
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <img src="2025-resultats-elections-europennes-01.webp" class="d-block w-100" alt="Carte choroplèthe du taux de participation et graphique comparatif depuis 2004">
-    </div>
-    <div class="carousel-item">
       <img src="2025-resultats-elections-europennes-02.webp" class="d-block w-100" alt="Cartes des nuances politiques arrivées en tête par commune de 2004 à 2024">
     </div>
     <div class="carousel-item">
+      <img src="2025-resultats-elections-europennes-01.webp" class="d-block w-100" alt="Carte choroplèthe du taux de participation et graphique comparatif depuis 2004">
+    </div>
+    <div class="carousel-item">
       <img src="2025-resultats-elections-europennes-03.webp" class="d-block w-100" alt="Carte croisant population immigrée et score du Rassemblement national">
+      </div>
   </div>
 
   <button class="carousel-control-prev" type="button" data-bs-target="#electionsCarousel" data-bs-slide="prev">
