@@ -16,7 +16,7 @@ pagetitle: "Portfolio SIG & Cartographie"
 
 Je suis Charlotte Le&nbsp;Mogne, géomaticienne issue d’un parcours de dix ans dans le journalisme de données et l'infographie, aujourd'hui basée à Rennes.
 
-Je mets les données au service des enjeux territoriaux, environnementaux ou techniques, de l’analyse spatiale à l’automatisation et aux outils d’aide à la décision.
+Je mets les données au service des enjeux territoriaux, économiques, environnementaux ou techniques, de l’analyse spatiale à l’automatisation et aux outils d’aide à la décision.
 
 À l'aise avec divers outils (QGIS, ArcGIS, PostgreSQL/PostGIS, FME, Python, R...), je suis disponible pour des missions en SIG, analyse spatiale et data.
 
