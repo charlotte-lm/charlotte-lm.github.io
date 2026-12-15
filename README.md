@@ -71,7 +71,7 @@ Ordre défini dans index.qmd
 
 
 **Page "À propos"**  
-- Classe interne `.img-profil` pour gérer l'emplacement de l'image de profil. Style défini en fin de page.
+- Classe interne `.img-profil` pour gérer l'emplacement de l'image de profil.
 - Liens "En savoir plus" avec style manuel
 - Classe interne `.contact-links` pour la mise en forme du bloc contact (liens non soulignés)
 
