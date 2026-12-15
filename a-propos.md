@@ -8,14 +8,17 @@ pagetitle: "Portfolio SIG & Cartographie"
 
 
 <!-- Image profil (style en fin de page) -->
+
 ![](img/img-profil-2026.png){fig-alt="" .img-profil}
 
 
 <!-- Présentation -->
 
-Je&nbsp;suis&nbsp;**Charlotte Le&nbsp;Mogne**, géomaticienne et chargée de&nbsp;projets SIG installée à Rennes. Après dix ans de journalisme de données et d'infographie, je me suis reconvertie dans les SIG. J'ai obtenu en octobre 2026 le master de géomatique SIGAT (Rennes&nbsp;2) et je suis aujourd'hui disponible pour des missions SIG et data.
+Je suis Charlotte Le&nbsp;Mogne, géomaticienne issue d’un parcours de dix ans dans le journalisme de données et l'infographie, aujourd'hui basée à Rennes.
 
-Ce portfolio rassemble des travaux d'analyse spatiale réalisés avec QGIS, R, Python et PostgreSQL/PostGIS. Ils ont pour la plupart fait l'objet de cartographies, pour certaines finalisées dans Illustrator ou Inkscape.
+Je mets les données au service des enjeux territoriaux, environnementaux ou techniques, de l’analyse spatiale à l’automatisation et aux outils d’aide à la décision.
+
+À l'aise avec divers outils (QGIS, ArcGIS, PostgreSQL/PostGIS, FME, Python, R...), je suis disponible pour des missions en SIG, analyse spatiale et data.
 
 ---
 
