@@ -13,8 +13,6 @@ $font-family-sans-serif: "Montserrat", system-ui, sans-serif;
 $headings-font-family: "League Spartan", "Montserrat", sans-serif;
 $headings-color: #111111;
 $headings-font-weight: 900;
-
-// Variables globales
 $accent-color: #01295f;
 
 
@@ -23,53 +21,40 @@ $accent-color: #01295f;
 
 /* === TITRES (PAGES ET EN-TÊTES) === */
 
-// Titres de contenu
+// Titres de contenu en Montserrat (cohérence avec le corps de texte)
 h1,
 h2,
 h3,
 h4,
 h5,
-h6,
-#title-block-header .title {
+h6 {
   font-family: $font-family-sans-serif;
   font-weight: 700;
   color: #111111;
 }
 
-// Mise en valeur de la classe personnalisée .text-primary-custom avec la couleur primaire du thème
-.text-primary-custom {
+// Titres h2 en couleur primaire du thème
+h2 {
   color: $primary;
 }
 
-// /* Filet sous les titres h2 en couleur d'accentuation */
-// h2.anchored {
-//   border-bottom: 2px solid $accent-color;
-//   padding-bottom: 1rem;
-//   padding-top: 1rem;
-// }
-
-// /* Supprimer le filet sous les titres h2 */
-// h2.anchored {
-//   border-bottom: none;
-// }
-
-// Flècle d'habillage des titres h3
-h3::before {
-  content: "\f138";
-  font-family: "bootstrap-icons";
-  font-size: 1em;
-  color: $accent-color;
-  margin-right: 0.45rem;
-  font-weight: 900;
-  display: inline-block;
-  line-height: 1;
-  vertical-align: -0.1em;
-}
-
-// Interligne haut h3
+// Titres h3 : interligne haut et flèche d'habillage Bootstrap
 h3 {
   margin-top: 2.5rem;
+
+  &::before {
+    content: "\f138";
+    font-family: "bootstrap-icons";
+    font-size: 1em;
+    color: $accent-color;
+    font-weight: 900;
+    margin-right: 0.45rem;
+    display: inline-block;
+    line-height: 1;
+    vertical-align: -0.1em;
+  }
 }
+
 
 /* === BARRE DE NAVIGATION === */
 

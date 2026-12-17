@@ -4,7 +4,7 @@ pagetitle: "Portfolio SIG & Cartographie"
 
 <!-- Titre page (À propos) -->
 
-## <span class="text-primary-custom"><i class="bi bi-person-bounding-box" style="margin-right: 0.35em;" aria-hidden="true"></i>**À propos**</span>
+## <i class="bi bi-person-bounding-box" style="margin-right: 0.35em;" aria-hidden="true"></i>**À propos**
 
 
 <!-- Image profil (style en fin de page) -->

@@ -23,7 +23,7 @@ listing:
 
 <!-- Titre page (Projets) et présentation -->
 
-## <span class="text-primary-custom"><i class="bi bi-globe-americas" style="margin-right: 0.35em;" aria-hidden="true"></i>**Projets**</span>  
+## <i class="bi bi-globe-americas" style="margin-right: 0.35em;" aria-hidden="true"></i>**Projets**
 
 Géomaticienne et chargée de projet SIG –&nbsp;après dix ans de journalisme de données&nbsp;–, je présente dans ce portfolio des travaux de cartographie, d'analyse spatiale, de traitement de données et d'infographie.
 
