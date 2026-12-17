@@ -16,7 +16,12 @@ url et nom du dépôt: `charlotte-lm.github.io`
 ├── img/                # Visuels globaux du site (bannière, photo de profil)
 └── projets/            # Répertoire des projets (un sous-dossier par projet)
     └── index.qmd       # Vue filtrable par catégorie (contient le script d'état actif)
+    └── _metadata.yml   # Configuration du dossier projet (navigation entre projet en tête de page)
+└── scripts/            # Répertoire des scripts
+    └── navigation-projets.js   # Navigation entre les différents projets
 ```
+
+---
 
 ## Navigation
 
@@ -30,7 +35,9 @@ Défini manuellement dans l'en-tête YAML
 - Catégorie active mise en évidence via un script JS en bas de projets/index.qmd (lit l'ancre #category= de l'URL pour appliquer la classe personnalisée `.is-active-category`).
 
 ### Fiches projets
+Navigation entre les projets construite en JavaScript (`scripts/navigation-projets.js`) à partir de l'ordre du listing principal, avec filet de séparation généré dynamiquement et masquage des libellés sous 480 px pour ne garder que les flèches.
 
+---
 
 ## Thème et personnalisations (`custom.scss`)
 
@@ -39,7 +46,6 @@ Thème Bootstrap "cosmo" et personnalisation dans  `custom.scss`
 ### Couleurs
 - Couleur principale : #12664f (vert)
 - Couleur bis : #01295f (bleu foncé)
-
 
 ### Textes
 
@@ -57,6 +63,8 @@ Thème Bootstrap "cosmo" et personnalisation dans  `custom.scss`
 **Bloc contact**  
 Classe personnalisée `.contact-links` pour la mise en forme du bloc contact (liens non soulignés) dans la page "À propos"
 
+
+---
 
 ## Images et icônes
 
@@ -90,6 +98,7 @@ Mise en forme personnalisée du carrousel Bootstrap :
 ### Image de profil
 Classe personnalisée `.img-profil` pour gérer l'emplacement de l'image de profil dans la page "À propos"
 
+---
 
 ## TO DO
 

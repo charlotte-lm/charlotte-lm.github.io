@@ -38,3 +38,6 @@ format:
       - custom.scss
     toc: false
     code-fold: true
+
+resources:
+  - scripts/navigation-projets.js

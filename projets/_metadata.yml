@@ -1,0 +1,5 @@
+include-before-body:
+  - text:
+      <nav class="nav-projets" aria-label="Navigation entre projets"></nav>
+  - text:
+      <script src="/scripts/navigation-projets.js" defer></script>
