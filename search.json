@@ -49,18 +49,11 @@
     "text": "Cheptels et artificialisation des sols en Bretagne : analyse et cartographie\n\n\n\nContexte\nCadre : travail réalisé dans le cadre du master SIGAT\nObjectifs : Ce projet vise à croiser la taille des cheptels (en UGBTA) et le taux d’artificialisation des sols à l’échelle communale en Bretagne, afin de mettre en perspective le poids de l’élevage face aux autres usages et dynamiques d’occupation des sols.\nPérimètre : Communes bretonnes (1 207 communes, avec rattachement des attributs de Saint-Gérand à la commune nouvelle de Saint-Gérand-Croixanvec).\nSources :\n\nAgreste, données d’élevage (UGBTA par commune)\nInsee et OSM, données d’occupation / artificialisation des sols et repères territoriaux\nCarto, fond de carte et habillage\n\n\n\nWorkflow\n\nPréparation et jointures attributaires sous QGIS\n\nStructuration des tables communales, harmonisation des identifiants et jointure des indicateurs d’UGBTA et d’artificialisation des sols sur la couche des communes bretonnes sous QGIS\nAjustement géométrique et attributaire sur la commune nouvelle de Saint-Gérand-Croixanvec à partir des entités d’origine\n\n\n\nDiscrétisation, cartographie et mise en page\n\nDéfinition de sept classes de taux d’artificialisation (de moins de 2 % à plus de 75 %) pour distinguer les territoires peu artificialisés et les pôles urbains, combinées à des cercles proportionnels pour les UGBTA\nComposition de la planche cartographique et ajout de graphiques d’effectifs communaux et de moyennes sur Illustrator"
   },
   {
-    "objectID": "projets/index.html",
-    "href": "projets/index.html",
-    "title": "PORTFOLIO SIG & CARTOGRAPHIE",
-    "section": "",
-    "text": "Géomaticienne et chargée de projet SIG – après dix ans de journalisme de données –, je présente dans ce portfolio des travaux de cartographie, d’analyse spatiale, de traitement de données et d’infographie.\n\n\n\nTous les projets  · QGIS· R· Statistiques· SQL· Infographie· IA"
-  },
-  {
     "objectID": "projets/index.html#projets",
     "href": "projets/index.html#projets",
     "title": "PORTFOLIO SIG & CARTOGRAPHIE",
-    "section": "",
-    "text": "Géomaticienne et chargée de projet SIG – après dix ans de journalisme de données –, je présente dans ce portfolio des travaux de cartographie, d’analyse spatiale, de traitement de données et d’infographie.\n\n\n\nTous les projets  · QGIS· R· Statistiques· SQL· Infographie· IA"
+    "section": "Projets",
+    "text": "Projets\nGéomaticienne et chargée de projet SIG – après dix ans de journalisme de données –, je présente dans ce portfolio des travaux de cartographie, d’analyse spatiale, de traitement de données et d’infographie.\n\n\n\nTous les projets  · QGIS· R· Statistiques· SQL· Infographie· IA"
   },
   {
     "objectID": "index.html",
